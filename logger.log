@@ -1,0 +1,184 @@
+2025-08-02 13:33:42,170 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 13:33:42,171 - Analytics Dashboard - ERROR - Error has occurred
+2025-08-02 13:33:42,171 - Analytics Dashboard - ERROR - 'churn'
+2025-08-02 13:33:49,878 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 13:33:49,878 - Analytics Dashboard - ERROR - Error has occurred
+2025-08-02 13:33:49,878 - Analytics Dashboard - ERROR - 'churn'
+2025-08-02 13:36:45,655 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 13:36:45,659 - Analytics Dashboard - INFO - 7032 - 1869 - 5163
+2025-08-02 13:36:45,662 - Analytics Dashboard - INFO - Cards created
+2025-08-02 13:36:45,879 - Analytics Dashboard - INFO - Histogram has been loaded
+2025-08-02 13:36:45,921 - Analytics Dashboard - INFO - Pie (Contract) has been loaded
+2025-08-02 13:36:45,958 - Analytics Dashboard - INFO - Pie (Gender) has been loaded
+2025-08-02 13:36:46,019 - Analytics Dashboard - INFO - Box has been created
+2025-08-02 13:36:56,517 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 13:36:56,520 - Analytics Dashboard - INFO - 7032 - 1869 - 5163
+2025-08-02 13:36:56,523 - Analytics Dashboard - INFO - Cards created
+2025-08-02 13:36:56,588 - Analytics Dashboard - INFO - Histogram has been loaded
+2025-08-02 13:36:56,622 - Analytics Dashboard - INFO - Pie (Contract) has been loaded
+2025-08-02 13:36:56,660 - Analytics Dashboard - INFO - Pie (Gender) has been loaded
+2025-08-02 13:36:56,712 - Analytics Dashboard - INFO - Box has been created
+2025-08-02 13:37:07,923 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 13:37:07,926 - Analytics Dashboard - INFO - 7032 - 1869 - 5163
+2025-08-02 13:37:07,929 - Analytics Dashboard - INFO - Cards created
+2025-08-02 13:37:07,999 - Analytics Dashboard - INFO - Histogram has been loaded
+2025-08-02 13:37:08,039 - Analytics Dashboard - INFO - Pie (Contract) has been loaded
+2025-08-02 13:37:08,081 - Analytics Dashboard - INFO - Pie (Gender) has been loaded
+2025-08-02 13:37:08,133 - Analytics Dashboard - INFO - Box has been created
+2025-08-02 13:54:58,955 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 13:54:58,958 - Analytics Dashboard - INFO - 7032 - 1869 - 5163
+2025-08-02 13:54:58,961 - Analytics Dashboard - INFO - Cards created
+2025-08-02 13:54:59,150 - Analytics Dashboard - INFO - Histogram has been loaded
+2025-08-02 13:54:59,197 - Analytics Dashboard - INFO - Pie (Contract) has been loaded
+2025-08-02 13:54:59,233 - Analytics Dashboard - INFO - Pie (Gender) has been loaded
+2025-08-02 13:54:59,292 - Analytics Dashboard - INFO - Box has been created
+2025-08-02 13:55:02,410 - Predict Churn - ERROR - [Errno 2] No such file or directory: 'model/churn_model.pkl'
+2025-08-02 13:55:02,410 - Predict Churn - ERROR - Error has occured
+2025-08-02 13:55:09,190 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:09,190 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:09,190 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:14,534 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:14,534 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:14,534 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:14,534 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:14,534 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 13:55:26,513 - Predict Churn - ERROR - [Errno 2] No such file or directory: 'model/churn_model.pkl'
+2025-08-02 13:55:26,513 - Predict Churn - ERROR - Error has occured
+2025-08-02 14:06:12,429 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 14:06:12,431 - Analytics Dashboard - INFO - 7032 - 1869 - 5163
+2025-08-02 14:06:12,436 - Analytics Dashboard - INFO - Cards created
+2025-08-02 14:06:12,650 - Analytics Dashboard - INFO - Histogram has been loaded
+2025-08-02 14:06:12,712 - Analytics Dashboard - INFO - Pie (Contract) has been loaded
+2025-08-02 14:06:12,766 - Analytics Dashboard - INFO - Pie (Gender) has been loaded
+2025-08-02 14:06:12,836 - Analytics Dashboard - INFO - Box has been created
+2025-08-02 14:06:21,057 - Predict Churn - ERROR - [Errno 2] No such file or directory: 'model/churn_model.pkl'
+2025-08-02 14:06:21,057 - Predict Churn - ERROR - Error has occured
+2025-08-02 14:06:27,505 - Predict Churn - ERROR - [Errno 2] No such file or directory: 'model/churn_model.pkl'
+2025-08-02 14:06:27,506 - Predict Churn - ERROR - Error has occured
+2025-08-02 14:07:36,949 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:07:54,807 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-02 14:07:54,810 - Analytics Dashboard - INFO - 7032 - 1869 - 5163
+2025-08-02 14:07:54,816 - Analytics Dashboard - INFO - Cards created
+2025-08-02 14:07:55,038 - Analytics Dashboard - INFO - Histogram has been loaded
+2025-08-02 14:07:55,099 - Analytics Dashboard - INFO - Pie (Contract) has been loaded
+2025-08-02 14:07:55,148 - Analytics Dashboard - INFO - Pie (Gender) has been loaded
+2025-08-02 14:07:55,216 - Analytics Dashboard - INFO - Box has been created
+2025-08-02 14:08:03,439 - Predict Churn - ERROR - [Errno 2] No such file or directory: 'model/churn_model.pkl'
+2025-08-02 14:08:03,439 - Predict Churn - ERROR - Error has occured
+2025-08-02 14:08:20,326 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:09:26,713 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:09:26,773 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:09:26,795 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:09:26,802 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:09:26,805 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:09:30,384 - Retrain Model - INFO - Retraining website loaded
+2025-08-02 14:09:30,450 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-02 14:09:30,472 - Retrain Model - INFO - Null values has been dropped
+2025-08-02 14:09:30,476 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-02 14:09:30,478 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-02 14:09:30,724 - Retrain Model - INFO - Model fitting has been completed
+2025-08-02 14:09:30,734 - Retrain Model - INFO - model has been updated
+2025-08-02 14:09:30,736 - Retrain Model - INFO - Selected features model has been updated
+2025-08-02 14:09:49,646 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:09:49,647 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:09:52,295 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:09:52,295 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:11:25,009 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:11:25,010 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:11:25,728 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:11:25,728 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:11:26,351 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:11:26,351 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:11:26,947 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:11:26,948 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:06,124 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:06,125 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:06,523 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:06,523 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:07,865 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:07,865 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:11,314 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:11,314 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:11,922 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:11,922 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:13,024 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:13,025 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:13,315 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:13,316 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:13,808 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:13,809 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:14,707 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:14,709 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:15,267 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:15,268 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:16,152 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:16,153 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:16,840 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:16,841 - Predict Churn - INFO - Feature model has been loaded
+2025-08-02 14:12:17,365 - Predict Churn - INFO - model has been loaded
+2025-08-02 14:12:17,365 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:11,584 - Analytics Dashboard - INFO - Data has been loaded
+2025-08-03 10:24:11,586 - Analytics Dashboard - INFO - 7032 - 1869 - 5163
+2025-08-03 10:24:11,591 - Analytics Dashboard - INFO - Cards created
+2025-08-03 10:24:11,867 - Analytics Dashboard - INFO - Histogram has been loaded
+2025-08-03 10:24:11,923 - Analytics Dashboard - INFO - Pie (Contract) has been loaded
+2025-08-03 10:24:11,981 - Analytics Dashboard - INFO - Pie (Gender) has been loaded
+2025-08-03 10:24:12,049 - Analytics Dashboard - INFO - Box has been created
+2025-08-03 10:24:16,992 - Retrain Model - INFO - Retraining website loaded
+2025-08-03 10:24:17,091 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:17,093 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:23,460 - Retrain Model - INFO - Retraining website loaded
+2025-08-03 10:24:23,508 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-03 10:24:23,526 - Retrain Model - INFO - Null values has been dropped
+2025-08-03 10:24:23,533 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-03 10:24:23,536 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-03 10:24:28,116 - Retrain Model - INFO - Retraining website loaded
+2025-08-03 10:24:28,181 - Retrain Model - INFO - Dataframe has been uploaded
+2025-08-03 10:24:28,203 - Retrain Model - INFO - Null values has been dropped
+2025-08-03 10:24:28,207 - Retrain Model - INFO - CustomerID column has been dropped
+2025-08-03 10:24:28,210 - Retrain Model - INFO - Rows: 7032 | Columns: 20
+2025-08-03 10:24:28,442 - Retrain Model - INFO - Model fitting has been completed
+2025-08-03 10:24:28,451 - Retrain Model - INFO - model has been updated
+2025-08-03 10:24:28,452 - Retrain Model - INFO - Selected features model has been updated
+2025-08-03 10:24:30,764 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:30,765 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:35,930 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:35,931 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:39,986 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:39,987 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:43,579 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:43,579 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:45,846 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:45,846 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:46,246 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:46,246 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:46,533 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:46,534 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:46,951 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:46,951 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:52,797 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:52,798 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:53,770 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:53,771 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:55,264 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:55,265 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:55,895 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:55,896 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:56,392 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:56,392 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:24:57,178 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:24:57,179 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:25:00,477 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:25:00,478 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:25:04,672 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:25:04,672 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:25:05,319 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:25:05,319 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:25:06,404 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:25:06,407 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:25:07,946 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:25:07,947 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:25:11,038 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:25:11,039 - Predict Churn - INFO - Feature model has been loaded
+2025-08-03 10:25:12,007 - Predict Churn - INFO - model has been loaded
+2025-08-03 10:25:12,008 - Predict Churn - INFO - Feature model has been loaded
